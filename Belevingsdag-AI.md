@@ -1,4 +1,3 @@
-# Belevingsdag AI
 In deze repository vindt u alles voor de **belevingsdag** voor het gedeelte **AI**.
 
 ## Wat moet je gaan maken?
